@@ -3,7 +3,8 @@
 
 See jagged, branching lightning bolts strike across **Distant Horizons** LOD terrain from thousands of blocks away!
 In vanilla Minecraft, lightning strikes beyond your loaded chunk render distance are completely invisible—leaving distant storms silent and dark on the horizon. **Ethery LOD Far Lightning Bolt** bridges that gap by rendering glowing, jagged lightning strikes directly inside Distant Horizons' LOD world.
-<img width="1916" height="1004" alt="Screenshot 2026-11-15 080037" src="https://github.com/user-attachments/assets/420a52bb-1df6-42ba-9cc1-44da845aa815" />
+<img width="1729" height="644" alt="Screenshot 2026-12-03 085055" src="https://github.com/user-attachments/assets/46181769-b139-4d20-8cec-90386ccc61d5" />
+
 * //Shaders on//
 * <img width="841" height="494" alt="Screenshot 2026-11-15 023824" src="https://github.com/user-attachments/assets/eb515453-fe22-4ae8-bdda-33df48cb84aa" />
 ---
